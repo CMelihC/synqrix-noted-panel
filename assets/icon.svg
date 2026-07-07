@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Synqrix icon">
+  <rect width="512" height="512" rx="112" fill="#101114"/>
+  <rect x="96" y="92" width="320" height="328" rx="44" fill="#f5f1e8"/>
+  <rect x="136" y="144" width="168" height="24" rx="12" fill="#101114"/>
+  <rect x="136" y="204" width="240" height="18" rx="9" fill="#6d6f75"/>
+  <rect x="136" y="254" width="204" height="18" rx="9" fill="#6d6f75"/>
+  <rect x="136" y="304" width="128" height="18" rx="9" fill="#6d6f75"/>
+  <circle cx="360" cy="156" r="28" fill="#39b980"/>
+</svg>
